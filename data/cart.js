@@ -1,4 +1,7 @@
-export const cart = [];
+export const cart = [{
+    productId: 1,
+    quantity: 2,
+}];
 
 export function addToCart(productId){
     let matchingItem;
@@ -18,4 +21,4 @@ export function addToCart(productId){
             quantity: 1
         });
     }
-}
+};
